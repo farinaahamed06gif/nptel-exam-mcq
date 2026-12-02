@@ -2,8 +2,17 @@
 Here i have given the link for all the mcq's which can be asked in nptal exam.
 MERGED ASSIGNMENT MCQ'S 
 ## Very very imp 🌟🌟[ WEEK 01,02,03 ASSESSMENT QUESTIONS link ](https://share.gemini.google/Ly3xcvo6oO8C)
+## READING MATERIALS
+[ Meta-Communication ](https://drive.google.com/file/d/1lcM9tqJpL6ldYcsxj5UeCtH0Sk6l2D-b/view?usp=drivesdk)
 
-# FROM READING MATERIALS (🌟IMP)
+[ Effectiveness of Communication](https://drive.google.com/file/d/13T376UQnrSA3TbyJ7i8h8QEBvLYtPq-V/view?usp=drivesdk)
+
+[ Barriers to Communication ](https://drive.google.com/file/d/1LpGQNyRPcaY06W0AE-32F2V4DWcyT4XW/view?usp=drivesdk)
+
+[ Culture and Communication ](https://drive.google.com/file/d/1EteCs2K8rArVa1CRzFXqWDFBQXJMYoon/view?usp=drivesdk)
+
+
+# MCQ FROM READING MATERIALS (🌟IMP)
 🌟[ Meta-Communication link](https://share.gemini.google/T4lJGGMiTPVy)
 
 🌟[ Effectiveness of Communication link](https://share.gemini.google/I4alGVXLhuxW)
