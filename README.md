@@ -12,7 +12,7 @@ MERGED ASSIGNMENT MCQ'S
 [ Culture and Communication ](https://drive.google.com/file/d/1EteCs2K8rArVa1CRzFXqWDFBQXJMYoon/view?usp=drivesdk)
 
 
-# MCQ FROM READING MATERIALS (🌟IMP)
+# MCQ FROM READING MATERIALS WEEK 01  (🌟IMP)
 🌟[ Meta-Communication link](https://share.gemini.google/T4lJGGMiTPVy)
 
 🌟[ Effectiveness of Communication link](https://share.gemini.google/I4alGVXLhuxW)
