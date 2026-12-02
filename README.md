@@ -21,7 +21,7 @@ MERGED ASSIGNMENT MCQ'S
 
 🌟[ Culture and Communication link](https://share.gemini.google/s0c2NLF8wSTq)
 
-## Short Sub Topics WEKK 01 
+## MCQ FROM VEDIO LECTURE WEKK 01 
 
 [ Defining Communication link](https://share.gemini.google/JJ3sImUilBBa)
 
