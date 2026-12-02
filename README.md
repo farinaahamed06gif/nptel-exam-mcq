@@ -8,7 +8,7 @@ ALL ASSIGNMENT MCQ'S
 
 [ Meta-Communication](https://share.gemini.google/T4lJGGMiTPVy)
 
-[ The Process of Communication]()
+[Active Listening & Managerial Communication](https://share.gemini.google/9ow6JZaOFV5I)
 
 [ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
 
