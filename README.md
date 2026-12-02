@@ -12,6 +12,8 @@ MERGED ASSIGNMENT MCQ'S
 
 🌟[ Culture and Communication](https://share.gemini.google/s0c2NLF8wSTq)
 
+## Short Sub Topics 
+
 [ Defining Communication](https://share.gemini.google/JJ3sImUilBBa)
 
 [ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
