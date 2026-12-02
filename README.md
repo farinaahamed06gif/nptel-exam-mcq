@@ -1,19 +1,21 @@
 # nptel-exam-mcq
 Here i have given the link for all the mcq's which can be asked in nptal exam.
-ALL ASSIGNMENT MCQ'S
+MERGED ASSIGNMENT MCQ'S 
+# Very very imp
+🌟🌟[ WEEK 01,02,03 ASSESSMENT QUESTIONS ](https://share.gemini.google/Ly3xcvo6oO8C)
 
 [ Defining Communication](https://share.gemini.google/JJ3sImUilBBa)
 
 [ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
 
-[ Meta-Communication](https://share.gemini.google/T4lJGGMiTPVy)
+🌟[ Meta-Communication](https://share.gemini.google/T4lJGGMiTPVy)
 
 [Active Listening & Managerial Communication](https://share.gemini.google/9ow6JZaOFV5I)
 
-[ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
+[ Selective & Intensive Reading ](https://share.gemini.google/4d4yjVgf7jjZ)
 
-[ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
+🌟[ Effectiveness of Communication](https://share.gemini.google/I4alGVXLhuxW)
 
-[ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
+🌟[ Barriers to Communication](https://share.gemini.google/QtbR5qRaeNLV)
 
-[ The Process of Communication](https://share.gemini.google/HAWAl4hPHdon)
+🌟[ Culture and Communication](https://share.gemini.google/s0c2NLF8wSTq)
