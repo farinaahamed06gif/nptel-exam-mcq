@@ -2,6 +2,8 @@
 Here i have given the link for all the mcq's which can be asked in nptal exam.
 MERGED ASSIGNMENT MCQ'S 
 ## Very very imp 🌟🌟[ WEEK 01,02,03 ASSESSMENT QUESTIONS link ](https://share.gemini.google/Ly3xcvo6oO8C) Direct question are asked from these !
+## [ WEEK 01,02,03 ASSESSMENT QUESTIONS link ](https://share.gemini.google/jSLQoWAihuvx)
+
 ## READING MATERIALS WEEK 01 
 [ Meta-Communication ](https://drive.google.com/file/d/1lcM9tqJpL6ldYcsxj5UeCtH0Sk6l2D-b/view?usp=drivesdk)
 
@@ -26,6 +28,16 @@ MERGED ASSIGNMENT MCQ'S
 [ Defining Communication link](https://share.gemini.google/JJ3sImUilBBa)
 
 [ The Process of Communication link](https://share.gemini.google/HAWAl4hPHdon)
+## WEEK 02
+
+[The Seven C’s of Business Communication](https://share.gemini.google/B0EWUS1zQVX8)
+
+[ Writing Effective E-Mails](https://share.gemini.google/8ar7eTYW1NG1)
+[ Business Letters](https://share.gemini.google/FpEl1VDeeshv)
+[ Meta-Communication link](https://share.gemini.google/T4lJGGMiTPVy)
+[ Meta-Communication link](https://share.gemini.google/T4lJGGMiTPVy)
+
+https://share.gemini.google/3EMU5eyCBFPQ
 
 
 
