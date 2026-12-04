@@ -2,7 +2,7 @@
 Here i have given the link for all the mcq's which can be asked in nptal exam.
 MERGED ASSIGNMENT MCQ'S 
 ## Very very imp 🌟🌟[ WEEK 01,02,03 ASSESSMENT QUESTIONS link ](https://share.gemini.google/Ly3xcvo6oO8C)
-## [ WEEK 01,02,03 ASSESSMENT QUESTIONS link ](https://share.gemini.google/jSLQoWAihuvx) Direct question are asked from these !
+## [ WEEK 04,05,06 ASSESSMENT QUESTIONS link ](https://share.gemini.google/jSLQoWAihuvx) Direct question are asked from these !
 
 
 ## READING MATERIALS WEEK 01 
