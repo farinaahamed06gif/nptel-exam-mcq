@@ -29,18 +29,14 @@ MERGED ASSIGNMENT MCQ'S
 [ Defining Communication link](https://share.gemini.google/JJ3sImUilBBa)
 
 [ The Process of Communication link](https://share.gemini.google/HAWAl4hPHdon)
+
 ## WEEK 02
 
 [The Seven C’s of Business Communication](https://share.gemini.google/B0EWUS1zQVX8)
 
 [ Writing Effective E-Mails](https://share.gemini.google/8ar7eTYW1NG1)
+
 [ Business Letters](https://share.gemini.google/FpEl1VDeeshv)
-[ Meta-Communication link](https://share.gemini.google/T4lJGGMiTPVy)
-[ Meta-Communication link](https://share.gemini.google/T4lJGGMiTPVy)
-
-https://share.gemini.google/3EMU5eyCBFPQ
-
-
 
 [Active Listening & Managerial Communication link](https://share.gemini.google/9ow6JZaOFV5I)
 
