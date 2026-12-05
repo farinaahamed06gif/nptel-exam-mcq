@@ -44,7 +44,8 @@ MERGED ASSIGNMENT MCQ'S
 🌟[ Business Letters](https://share.gemini.google/FpEl1VDeeshv)
 
 ## MCQ FROM WEEK 04
-🌟🌟[ Oral Communication: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI)
+### combones all the topics in one file
+🌟🌟[ Oral Communication: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI) 
 
 ## MCQ FROM WEEK 05
 🌟[ The Four P's of Presentation (Planning, Preparation, Practice, Performance)](https://share.gemini.google/JuMD7XnEXN4g)
