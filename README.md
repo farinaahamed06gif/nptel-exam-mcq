@@ -34,7 +34,7 @@ MERGED ASSIGNMENT MCQ'S
 
 [The Seven C’s of Business Communication](https://share.gemini.google/B0EWUS1zQVX8)
 [Active Listening & Managerial Communication link](https://share.gemini.google/9ow6JZaOFV5I)
-
+[ Selective & Intensive Reading link](https://share.gemini.google/4d4yjVgf7jjZ)
 ## MCQ FROM WEEK 03
 
 [ Writing Effective E-Mails](https://share.gemini.google/8ar7eTYW1NG1)
@@ -42,6 +42,8 @@ MERGED ASSIGNMENT MCQ'S
 [ Business Letters](https://share.gemini.google/FpEl1VDeeshv)
 
 ## MCQ FROM WEEK 03
+[ Oral Communication: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI)
 
-[ Selective & Intensive Reading link](https://share.gemini.google/4d4yjVgf7jjZ)
-https://share.gemini.google/zMvVBZp8bBiI
+## MCQ FROM WEEK 04
+[ The Four P's of Presentation (Planning, Preparation, Practice, Performance)](https://share.gemini.google/JuMD7XnEXN4g)
+
