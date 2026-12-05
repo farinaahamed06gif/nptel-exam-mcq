@@ -51,5 +51,7 @@ MERGED ASSIGNMENT MCQ'S
 
 ## MCQ FROM WEEK 06
 🌟[  Etiquette, Networking](https://share.gemini.google/3cwqEjOHEzOd)
+#  [ 2024 pyq ](https://drive.google.com/file/d/19TAs1qGQqWF0vbJdrpw4BonfxrUOZfhE/view?usp=drivesdk)
+
 
 
