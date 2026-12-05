@@ -47,6 +47,7 @@ MERGED ASSIGNMENT MCQ'S
 ## MCQ FROM WEEK 05
 [ The Four P's of Presentation (Planning, Preparation, Practice, Performance)](https://share.gemini.google/JuMD7XnEXN4g)
 
+## MCQ FROM WEEK 06
 [  Etiquette, Networking](https://share.gemini.google/3cwqEjOHEzOd)
 
 
