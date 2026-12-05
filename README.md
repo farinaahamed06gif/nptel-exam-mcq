@@ -22,7 +22,7 @@ MERGED ASSIGNMENT MCQ'S
 
 🌟[ Barriers to Communication link](https://share.gemini.google/QtbR5qRaeNLV)
 
-🌟[ Culture and Communication link](https://share.gemini.google/s0c2NLF8wSTq)
+[ Culture and Communication link](https://share.gemini.google/s0c2NLF8wSTq)
 
 ## MCQ FROM VEDIO LECTURE WEEK 01 
 
@@ -32,22 +32,24 @@ MERGED ASSIGNMENT MCQ'S
 
 ## MCQ FROM WEEK 02
 
-[The Seven C’s of Business Communication](https://share.gemini.google/B0EWUS1zQVX8)
-[Active Listening & Managerial Communication link](https://share.gemini.google/9ow6JZaOFV5I)
-[ Selective & Intensive Reading link](https://share.gemini.google/4d4yjVgf7jjZ)
+🌟[The Seven C’s of Business Communication](https://share.gemini.google/B0EWUS1zQVX8)
+
+ [Active Listening & Managerial Communication link](https://share.gemini.google/9ow6JZaOFV5I)
+ 
+ [ Selective & Intensive Reading link](https://share.gemini.google/4d4yjVgf7jjZ)
 ## MCQ FROM WEEK 03
 
-[ Writing Effective E-Mails](https://share.gemini.google/8ar7eTYW1NG1)
+🌟[ Writing Effective E-Mails](https://share.gemini.google/8ar7eTYW1NG1)
 
-[ Business Letters](https://share.gemini.google/FpEl1VDeeshv)
+🌟[ Business Letters](https://share.gemini.google/FpEl1VDeeshv)
 
 ## MCQ FROM WEEK 04
-[ Oral Communication: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI)
+🌟🌟[ Oral Communication: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI)
 
 ## MCQ FROM WEEK 05
-[ The Four P's of Presentation (Planning, Preparation, Practice, Performance)](https://share.gemini.google/JuMD7XnEXN4g)
+🌟[ The Four P's of Presentation (Planning, Preparation, Practice, Performance)](https://share.gemini.google/JuMD7XnEXN4g)
 
 ## MCQ FROM WEEK 06
-[  Etiquette, Networking](https://share.gemini.google/3cwqEjOHEzOd)
+🌟[  Etiquette, Networking](https://share.gemini.google/3cwqEjOHEzOd)
 
 
