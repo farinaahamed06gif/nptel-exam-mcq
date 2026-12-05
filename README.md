@@ -1,8 +1,9 @@
 # nptel-exam-mcq
 Here i have given the link for all the mcq's which can be asked in nptal exam.
 MERGED ASSIGNMENT MCQ'S 
+# Direct question are asked from these !
 ## Very very imp 🌟🌟[ WEEK 01,02,03 ASSESSMENT QUESTIONS link ](https://share.gemini.google/Ly3xcvo6oO8C)
-##  🌟🌟 [ WEEK 04,05,06 ASSESSMENT QUESTIONS link ](https://share.gemini.google/jSLQoWAihuvx) Direct question are asked from these !
+##  🌟🌟 [ WEEK 04,05,06 ASSESSMENT QUESTIONS link ](https://share.gemini.google/jSLQoWAihuvx) 
 
 
 ## READING MATERIALS WEEK 01 
@@ -53,7 +54,7 @@ MERGED ASSIGNMENT MCQ'S
 ## MCQ FROM WEEK 06
 🌟[  Etiquette, Networking](https://share.gemini.google/3cwqEjOHEzOd)
 
-# 🌟🌟 [ 2024 pyq ](https://drive.google.com/file/d/19TAs1qGQqWF0vbJdrpw4BonfxrUOZfhE/view?usp=drivesdk)
+#  🌟🌟🌟🌟 [ 2024 pyq ](https://drive.google.com/file/d/19TAs1qGQqWF0vbJdrpw4BonfxrUOZfhE/view?usp=drivesdk)
 
 
 
